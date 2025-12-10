@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical">
+
+    <com.example.elements_personalitzats.OddEvenEditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <com.example.elements_personalitzats.ZeroEditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <com.example.elements_personalitzats.EmailValidatorView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:textError="Introduzca un email válido"
+        app:underlineErrorColor="@color/red"
+        app:underlineSuccessColor="@color/green" />
+
+    <com.example.elements_personalitzats.DniValidator
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:textError="Introduzca un dni valido"
+        app:underlineErrorColor="@color/red"
+        app:underlineSuccessColor="@color/green"/>
+
+</LinearLayout>
